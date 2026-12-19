@@ -1,0 +1,10 @@
+{
+  "description": "A Vietnamese platform for independent manga, comics, and light novels, offering chapter reading, purchases, reader accounts, and publishing tools.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
