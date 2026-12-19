@@ -580,6 +580,7 @@ function App() {
           ))}
         </nav>
       </header>
+      <div className="flex items-start gap-5">{renderFrame(false, 0)}</div>
       <p className="mt-4 flex items-center gap-2 text-sm text-quiet">
         <span className="size-1.5 rounded-full bg-amber" />
         Bản xem thử tương tác · Dữ liệu chỉ dùng trong phiên này
