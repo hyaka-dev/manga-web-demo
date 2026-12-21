@@ -101,7 +101,7 @@ function App() {
   }
 
   return (
-    <main className="mx-auto max-w-[1930px] px-4 pt-5 pb-6 sm:px-8 sm:pt-6">
+    <main className="mx-auto max-w-[1930px] px-4 pt-5 pb-6 sm:px-8 sm:pt-6 overflow-x-hidden">
       <header className=" flex flex-wrap items-center justify-between gap-x-10 gap-y-3 pb-2">
         <div className="flex items-center gap-3">
           <span className="grid size-10 shrink-0 place-items-center rounded-lg border border-[#604729] bg-[#302418] text-amber">
@@ -129,7 +129,7 @@ function App() {
 
       <div
         ref={frameRef}
-        className="@container relative h-[min(900px,calc(100dvh-182px))] min-h-[650px] overflow-y-auto rounded-xl border border-[#423a32] bg-ink [scrollbar-width:thin] [scrollbar-color:#534638_#101010]"
+        className="@container relative left-1/2 -translate-x-1/2 w-screen h-[min(900px,calc(100dvh-182px))] min-h-[650px] overflow-y-auto border border-[#423a32] bg-ink [scrollbar-width:thin] [scrollbar-color:#534638_#101010]"
       >
         {current === "home" && (
           <Home

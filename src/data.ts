@@ -2,7 +2,7 @@ import type { IconName } from "./components/Icon";
 import type { Chapter, Role, View } from "./types";
 import { dateAt } from "./utils";
 
-export const SITE_NAME = "Seeds";
+export const SITE_NAME = "READ SEEDS";
 export const SITE_TAGLINE = "VietNamese Comic";
 
 /** Mỗi mục menu: ai được thấy. Thêm trang mới = thêm 1 dòng ở đây + 1 dòng trong App.tsx */
