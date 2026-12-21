@@ -146,13 +146,9 @@ function App() {
             chapters={sorted}
             owned={owned}
             openChapter={openChapter}
-            goHome={() => visit("home")}
             theme={theme}
-            setTheme={setTheme}
             fontSize={fontSize}
-            setFontSize={setFontSize}
             line={line}
-            setLine={setLine}
           />
         )}
         {current === "auth" && (

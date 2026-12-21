@@ -1,4 +1,4 @@
-import { useId, useRef, useState } from "react";
+import { useState } from "react";
 import type { Chapter } from "../types";
 import { FormattedText } from "../components/FormattedText";
 import { Icon } from "../components/Icon";
@@ -11,30 +11,23 @@ export default function Reader({
   chapters,
   owned,
   openChapter,
-  goHome,
   theme,
-  setTheme,
   fontSize,
-  setFontSize,
   line,
-  setLine,
 }: {
   chapter: Chapter;
   chapters: Chapter[];
   owned: Set<number>;
   openChapter: (c: Chapter) => void;
-  goHome: () => void;
+
   theme: "light" | "sepia" | "dark";
-  setTheme: (t: "light" | "sepia" | "dark") => void;
+
   fontSize: number;
-  setFontSize: (s: number) => void;
+
   line: number;
-  setLine: (s: number) => void;
 }) {
-  const [settings, setSettings] = useState(false);
   const [format, setFormat] = useState<"comic" | "text" | null>(null);
-  const settingsButton = useRef<HTMLButtonElement>(null);
-  const settingsId = useId();
+
   const index = chapters.findIndex((c) => c.id === chapter.id);
   const comic = (format ?? chapter.kind) === "comic";
   const move = (c: Chapter) => {
